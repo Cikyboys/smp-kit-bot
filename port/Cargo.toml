@@ -2,6 +2,9 @@
 name = "smp-kit-bot"
 version = "0.1.0"
 edition = "2024"
+license = "MIT"
+description = "Native fake-player lifecycle commands for Starling 0.9.3"
+publish = false
 
 [dependencies]
-mod-api = { package = "sunrise-mod-api", path = ".sunrise/sdk/api/crates/sunrise-mod-api" }
+sunrise-mod-api = { path = ".sunrise/sdk/api/crates/sunrise-mod-api" }
