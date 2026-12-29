@@ -9,4 +9,3 @@ side = "both"
 [native]
 game = "26.3"
 sunrise = "e8f7d1528fd3384287110e52b62f770e0bae0df6"
-mixins = "e59da9094f0c2fdda6c627fe9eff22dec6a906f0"
