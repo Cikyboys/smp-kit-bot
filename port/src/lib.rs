@@ -36,8 +36,10 @@ fn issuer(host: &dyn ServerHost, source: &CommandSource) -> Result<(PlayerRef, L
 }
 
 fn feedback(host: &mut dyn ServerHost, message: impl Into<String>) -> Result<i32, Box<Text>> {
-    host.commands().feedback(Text::literal(message.into()), false)?;
-    Ok(1)
+    match host.commands().feedback(Text::literal(message.into()), false) {
+        Ok(()) => Ok(1),
+        Err(_) => Err(Text::literal("Could not send command feedback.").into()),
+    }
 }
 
 fn spawn(
