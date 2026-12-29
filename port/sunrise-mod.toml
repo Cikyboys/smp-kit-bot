@@ -1,0 +1,12 @@
+id = "smp_kit_bot"
+name = "SMP Kit Bot"
+version = "0.1.0"
+description = "Native fake-player lifecycle commands for Starling 0.9.3."
+authors = ["Cikyboys"]
+license = "MIT"
+side = "both"
+
+[native]
+game = "26.3"
+sunrise = "e8f7d1528fd3384287110e52b62f770e0bae0df6"
+mixins = "e59da9094f0c2fdda6c627fe9eff22dec6a906f0"
